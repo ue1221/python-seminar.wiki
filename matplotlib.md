@@ -18,7 +18,7 @@ line styleは次のリンクを参照(https://matplotlib.org/gallery/lines_bars_
 
 `clip_on`はFalseにすると軸上でマーカーが切れないようにできる
 
-## 図の大きさの調整(必ずしも必要ない)
+## 図の大きさの調整(必ずしも必要ないが、必要ならplotする前に書くこと)
 `plt.axes([x,y,l,h])`x:図の横方向の位置 y:図の縦方向の位置 l:図の横幅 h:図の高さ
 
 ## 軸ラベル
@@ -31,3 +31,31 @@ line styleは次のリンクを参照(https://matplotlib.org/gallery/lines_bars_
 
 `plt.ylim(min,max)`y軸範囲
 
+## 凡例の挿入
+`plt.legend(loc="best",title="hanrei-dayo",ncol=2,numpoints=1)`
+
+`loc`は凡例の場所(best:適当、upper/lower right/left:で右上左上右下左下指定可能、centerもあった気がする)
+
+`title`は凡例のタイトル
+
+`ncol`は凡例中の行数
+
+`numpoints`は凡例に表示するマーカーの数(最近デフォルトで1つになった？から気にしなくてよいかも？)
+
+## グリッドを入れたい
+`plt.grid(which='major',color='black',linestyle=':')`
+
+`which`どのくらいの間隔でグリッドを入れるか？(major or minor)
+
+## グラフタイトル
+plt.title("taitoru-dayo")
+
+## logプロット
+`plt.xscale("log")`、`plt.yscale("log")`で設定可能
+
+## 図の保存
+`plt.savefig("zu.png",format='png',dpi=300,bbox_inches="tight")`
+
+`format`はpng、jpeg、tiff、pdfで行けることを確認済み
+
+`bbox_inches="tight"`にしないと、保存するときに軸ラベルとかタイトルが切れることがある
