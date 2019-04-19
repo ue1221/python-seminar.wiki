@@ -2,7 +2,9 @@
 `import matplotlib.pyplot as plt`が最初に必要
 
 ## プロットしてみよう
-`plt.plot(x,y,"o-",c="b",lw=1,label="example",clip_on=False)`
+`plt.plot(x,y,"o-",c="b",lw=1,label="purotto",clip_on=False)`
+
+yだけでもプロットできる
 
 何もなしで`" "`で囲むとmarkerとline styleの指定になる(ただしyの直後に置いた場合のみ、color指定の後に何もなしでmarkerを指定するとエラーになる)
 
