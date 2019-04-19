@@ -1,2 +1,2 @@
-1. [[print and for loop|print and for loop]]
-1. [[matplotlib|matplotlib]]
+1. [[1. print and for loop|1. print and for loop]]
+1. [[2. matplotlib|2. matplotlib]]
