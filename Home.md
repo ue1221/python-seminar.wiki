@@ -1,1 +1,2 @@
-Welcome to the python-seminar wiki!
+1. Python
+1. matplotlib
