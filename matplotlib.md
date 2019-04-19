@@ -20,9 +20,6 @@ line styleは次のリンクを参照(https://matplotlib.org/gallery/lines_bars_
 
 `clip_on`はFalseにすると軸上でマーカーが切れないようにできる
 
-## 図の大きさの調整(必ずしも必要ないが、必要ならplotする前に書くこと)
-`plt.axes([x,y,l,h])`x:図の横方向の位置 y:図の縦方向の位置 l:図の横幅 h:図の高さ
-
 ## 軸ラベル
 `plt.xlabel("hogehoge")`x軸ラベル
 
@@ -61,3 +58,17 @@ plt.title("taitoru-dayo")
 `format`はpng、jpeg、tiff、pdfで行けることを確認済み
 
 `bbox_inches="tight"`にしないと、保存するときに軸ラベルとかタイトルが切れることがある
+
+## 図の大きさの調整(必ずしも必要ないが、必要ならplotする前に書くこと)
+`plt.axes([x,y,l,h])`x:図の横方向の位置 y:図の縦方向の位置 l:図の横幅 h:図の高さ
+
+## 複数の図を1枚の画像として保存したい
+`plt.axes([x1,y1,l1,h1])`
+`plt.plot(a1,b1)`
+`plt.axes([x2,y2,l2,h2])`
+`plt.plot(a2,b2)`
+`plt.show()`
+とすればよい。
+
+1回の`plt.show()`につき1枚の画像として扱われる。
+`ax=fig.subplot`みたいなのもあるが個人的には`plt.axes`で一つ一つ各グラフのサイズと場所を制御した方が作りたい図を作りやすいと思う。
