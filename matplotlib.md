@@ -47,7 +47,9 @@ line styleは次のリンクを参照(https://matplotlib.org/gallery/lines_bars_
 `which`どのくらいの間隔でグリッドを入れるか？(major or minor)
 
 ## グラフタイトル
-plt.title("taitoru-dayo")
+`plt.title("taitoru-dayo",y=1.2)`
+
+yを調整するとタイトルの文字の高さを調整できる
 
 ## logプロット
 `plt.xscale("log")`、`plt.yscale("log")`で設定可能
