@@ -47,3 +47,8 @@ NumPyのarrayのndarrayをうまくCythonと組み合わせると爆速になり
 `cdef np.ndarray[DOUBLE_t,ndim=1] X=np.zeros(n)`とかです。
 
 ここで出てくる`DOUBLE_t`というのは、はじめに`ctypedef np.float64_t DOUBLE_t`とちゃんと宣言しておく必要があります。
+
+## どのくらい速いの?
+1次元の熱伝導方程式を中央差分で解いた例を挙げてあります。それではPythonのみで書いた場合に比べて、コードをただ`cdef`しただけの場合、
+
+## どこから手を付けたらいいの?
