@@ -3,4 +3,4 @@
 1. 2019/04/29 || [[NumPy|3. NumPy]]
 1. 2019/XX/XX || [[Cython|X. Cython]]
 1. 2019/YY/YY || [[Pandas|Y. Pandas]]
-1. 2019/ZZ/ZZ || [[Pandas|Z. SciPy]]
+1. 2019/ZZ/ZZ || [[SciPy|Z. SciPy]]
