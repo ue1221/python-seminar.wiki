@@ -1,7 +1,7 @@
 1. 2019/04/22 || [[basic|1. basic]]
 1. 2019/04/22 || [[matplotlib|2. matplotlib]]
 1. 2019/05/13 || [[Data read and write|3. Data read and write]]
-1. 2019/04/29 || [[NumPy|3. NumPy]]
+1. 2019/04/29 || [[NumPy|4. NumPy]]
 1. 2019/XX/XX || [[Cython|X. Cython]]
 1. 2019/YY/YY || [[Pandas|Y. Pandas]]
 1. 2019/ZZ/ZZ || [[SciPy|Z. SciPy]]
