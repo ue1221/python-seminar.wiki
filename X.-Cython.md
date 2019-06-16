@@ -12,6 +12,8 @@ Cythonは静的型付け言語のC/C++とPythonを組み合わせた言語で、
 
 Cythonの基本は「型付けしまくる」ことだけ(?)なので簡単です。
 
+例は[ここ](https://github.com/HanayaOkuda/RSF)にあります。
+
 ## Cythonにするときに必要なもの
 `%load_ext Cython`これを最初にやっておく必要があります。
 
